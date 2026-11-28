@@ -1,0 +1,5 @@
+cenv-installer (0.0.1-1) UNRELEASED; urgency=medium
+
+  * Initial release. (Closes: #nnnn)  <nnnn is the bug number of your ITP>
+
+ -- Eric Little <zyne@unknown>  Fri, 27 Nov 2026 17:41:09 -0500
